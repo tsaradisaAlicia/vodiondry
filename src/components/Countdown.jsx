@@ -16,10 +16,10 @@ export default function Countdown() {
       }
 
       setTimeLeft({
-        Jours: Math.floor(distance / (1000 * 60 * 60 * 24)),
-        Heures: Math.floor((distance / (1000 * 60 * 60)) % 24),
-        Minutes: Math.floor((distance / (1000 * 60)) % 60),
-        Secondes: Math.floor((distance / 1000) % 60),
+        Andro: Math.floor(distance / (1000 * 60 * 60 * 24)),
+        Ora: Math.floor((distance / (1000 * 60 * 60)) % 24),
+        Minitra: Math.floor((distance / (1000 * 60)) % 60),
+        Segondra: Math.floor((distance / 1000) % 60),
       });
     };
 
