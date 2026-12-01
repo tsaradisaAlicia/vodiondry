@@ -87,6 +87,61 @@ function App() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.3, duration: 0.8 }}
               >
+              <h1>Nous nous marions</h1>
+
+              <Heart className="heart-icon" />
+
+              <div className="couple-names">
+                <span>Dina</span>
+                <span className="and">&</span>
+                <span>Manda</span>
+              </div>
+
+              <img
+                src="/images/couple.png"
+                alt="Dina et Manda"
+                className="couple-photo"
+              />
+
+              <p className="invitation-message">
+                Le bonheur n'est réel que lorsqu'il est partagé.
+                Nous serions heureux de vous compter parmi nous
+                pour célébrer notre amour.
+              </p>
+
+              <div className="date-section">
+                <span className="date-line"></span>
+                <h2>26 Décembre 2026</h2>
+                <span className="date-line"></span>
+              </div>
+
+              <p className="section-title">
+                NOTRE GRAND JOUR APPROCHE
+              </p>
+
+              <Countdown />
+
+              <div className="event-section">
+                <h2>La cérémonie</h2>
+                <MapPin />
+                <p>15h: Commune Anosy Avaratra</p>
+                <p>16h30: Chapelle Don Orion Antsofinondry</p>
+                <p> ou EKAR Soavinimerina</p>
+              </div>
+
+              <div className="event-section">
+                <h2>La réception</h2>
+                <MapPin />
+                <p>Espace Eldorado Évènements</p>
+                <p>Soavinimerina</p>
+              </div>
+
+              <a
+                className="map-button"
+                href="https://www.google.com/maps/search/?api=1&query=Commune+Anosy+Avaratra"
+                target="_blank"
+                rel="noreferrer"
+              />
                 <h1 className="header-title">Vodiondrin'i</h1>
               </motion.div>
 
