@@ -123,14 +123,11 @@ function App() {
               </motion.div>
 
               {/* Message d'invitation */}
-              <motion.p
-                className="invitation-message"
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                transition={{ delay: 0.9, duration: 0.8 }}
-              >
-                Noho ny fahasoavan'Andriamanitra sy ny fitiavana izay nampiray fo azy ireo, dia faly ny fianakaviana manasa anareo hanotrona sy hitsodrano ny vodiondrin'i Dina sy Manda.
-              </motion.p>
+              <p className="invitation-message">
+                Noho ny fahasoavan'Andriamanitra sy ny fitiavana izay nampiray fo azy ireo, 
+                dia faly ny fianakaviana manasa anareo hanotrona sy hitsodrano ny vodiondrin'i <br />
+                Dina sy Manda.
+              </p>
 
               {/* Date */}
               <motion.div
@@ -165,7 +162,6 @@ function App() {
                   <div className="icon-wrapper">
                     <Clock />
                   </div>
-                  <h2>Ny fotoana</h2>
                   <p>Amin'ny 3 ora tolakandro (15:00)</p>
                 </motion.div>
 
@@ -177,7 +173,6 @@ function App() {
                   <div className="icon-wrapper">
                     <MapPin />
                   </div>
-                  <h2>Ny toerana</h2>
                   <p>Alasora</p>
                 </motion.div>
               </div>
