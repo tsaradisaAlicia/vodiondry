@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { MapPin, Heart, Music, Music2, Calendar, Clock, Sparkles } from "lucide-react";
 
 import Envelope from "./components/Envelope";
-import Countdown from "./components/Countdown";
+
 import "./App.css";
 
 function App() {
@@ -43,7 +43,7 @@ function App() {
 
   return (
     <main className="wedding-page">
-      <audio ref={audioRef} src="/music/wedding-song.mp3" loop />
+      
 
       <AnimatePresence mode="wait">
         {!isOpened ? (
@@ -64,16 +64,7 @@ function App() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.2, ease: "easeOut" }}
           >
-            {/* Bouton Musique Flottant */}
-            <motion.button
-              whileHover={{ scale: 1.1 }}
-              whileTap={{ scale: 0.95 }}
-              className={`music-button ${isPlaying ? "playing" : ""}`}
-              onClick={toggleMusic}
-              aria-label="Activer ou désactiver la musique"
-            >
-              {isPlaying ? <Music className="music-icon spin" /> : <Music2 className="music-icon" />}
-            </motion.button>
+
 
             <div className="invitation-content">
               <div className="corner-decor top-left"></div>
